@@ -24,7 +24,7 @@ spec:
       containers:
       - name: mongodb
         image: manojkumar267/mongodb:1.0.0
-        imagePullPolicy: Always
+        imagePullPolicy: Always #every time it pull the image even it is downloaded also, it is safe
 ---
 apiVersion: v1
 kind: Service
