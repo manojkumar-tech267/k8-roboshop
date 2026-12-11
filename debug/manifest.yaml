@@ -6,5 +6,5 @@ metadata:
 spec:
   containers:
   - name: debug 
-    image: joindevops/debug:1.4.0
+    image: manojkumar267/debug:1.0.0
     imagePullPolicy: Always
